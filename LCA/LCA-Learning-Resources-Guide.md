@@ -15,6 +15,8 @@ A structured, link-heavy map of the open-access LCA ecosystem — standards, tex
 7. [Free Life Cycle Inventory (LCI) Databases](#7-free-life-cycle-inventory-lci-databases)
 8. [Hands-On Tutorials & Notebooks](#8-hands-on-tutorials--notebooks)
 9. [Suggested Learning Pathway](#9-suggested-learning-pathway)
+10. [Example Studies & Real-World Applications](#10-example-studies--real-world-applications)
+11. 🇪🇸 [Recursos de Autoestudio en Español](#11-recursos-de-autoestudio-en-español-spanish-resources)
 
 ---
 
@@ -180,3 +182,18 @@ When learning LCA, stepping away from the methodology handbooks and reading how 
 * **[Life Cycle Assessment as a Tool for Green Chemistry (Thesis, Ivan Muñoz Ortiz, 2006)](https://www.psa.es/es/unidades/tsa/docs/Tesis_Ivan_Munoz.pdf)**
 * **What it is:** A foundational PhD thesis applying LCA to advanced, solar-driven oxidation processes (like heterogeneous photocatalysis and photo-Fenton) for wastewater treatment at the Plataforma Solar de Almería.
 * **Why read it:** It perfectly bridges the gap between lab-scale "Green Chemistry" and full-scale environmental engineering, demonstrating how to measure the actual environmental "greenness" of novel chemical processes rather than just assuming they are eco-friendly.
+
+
+---
+
+## 11. 🇪🇸 Recursos de Autoestudio en Español (Spanish Resources)
+
+
+> ⚠️ **Aviso importante:** la gran mayoría del material técnico avanzado de ACV —incluyendo las bases de datos de inventario (LCI) como ecoinvent, la documentación de software como Brightway, y la literatura científica— está únicamente en inglés. Para avanzar más allá de los fundamentos, tarde o temprano necesitarás manejarte en inglés. Consulta la [Sección 6 (Brightway)](#6-open-source-lca-software-focus-on-brightway) y la [Sección 8 (Tutoriales y Notebooks)](#8-hands-on-tutorials--notebooks) para los materiales de aprendizaje de Brightway, que son la referencia principal para quien quiera avanzar hacia el modelado de ACV basado en código.
+
+### 11.1 Manuales y Guías Metodológicas (Handbooks & Guides)
+
+| Documento | Enfoque | Enlace |
+| --- | --- | --- |
+| **Guías de Análisis de Ciclo de Vida (Ihobe)** | Publicadas por la agencia medioambiental del Gobierno Vasco, estas guías explican con claridad las 4 fases de la norma ISO y ofrecen metodologías prácticas para calcular huellas ambientales y realizar análisis de puntos críticos (hotspots). | [PDF (Ihobe)](https://www.ihobe.eus/sites/default/files/2025-04/03%20An%C3%A1lisis%20ciclo.pdf) |
+
